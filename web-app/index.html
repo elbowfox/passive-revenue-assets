@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Prompt Enhancer - Free AI Tool</title>
+  <style>
+    body { font-family: system-ui; max-width: 700px; margin: 40px auto; padding: 20px; background: #f5f5f5; }
+    textarea { width: 100%; height: 120px; padding: 12px; margin: 10px 0; border-radius: 8px; border: 1px solid #ddd; }
+    button { background: #0066ff; color: white; padding: 12px 24px; border: none; border-radius: 8px; cursor: pointer; font-size: 16px; }
+    .result { background: white; padding: 16px; border-radius: 8px; margin-top: 20px; white-space: pre-wrap; }
+    .pro { background: #fff3cd; padding: 12px; border-radius: 8px; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Prompt Enhancer</h1>
+  <p>Paste a rough prompt. Get an optimized version for better AI results.</p>
+  <textarea id="input" placeholder="e.g. write a blog post about coffee"></textarea>
+  <button onclick="enhance()">Enhance Prompt</button>
+  <div id="output" class="result" style="display:none;"></div>
+  <div class="pro">
+    <strong>Pro Tip:</strong> Unlimited enhanced prompts + custom styles available in the full pack. 
+    <a href="https://gumroad.com" target="_blank">Get Prompt Packs →</a>
+  </div>
+  <script>
+    async function enhance() {
+      const text = document.getElementById("input").value;
+      if (!text) return;
+      document.getElementById("output").style.display = "block";
+      document.getElementById("output").textContent = "Enhancing... (this is a demo - integrate OpenAI API key on backend for production)";
+      
+      // Demo local enhancement
+      const enhanced = `You are an expert. ${text.trim()}. Provide a detailed, structured, high-quality response with examples, actionable steps, and clear formatting.`;
+      setTimeout(() => {
+        document.getElementById("output").textContent = enhanced;
+      }, 800);
+    }
+  </script>
+</body>
+</html>
