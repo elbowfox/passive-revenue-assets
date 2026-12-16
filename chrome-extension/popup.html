@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 300px; padding: 16px; font-family: system-ui; }
+    input, button { width: 100%; padding: 8px; margin: 6px 0; }
+    button { background: #0066ff; color: white; border: none; border-radius: 6px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h3>ToneShift AI</h3>
+  <label>OpenAI API Key:</label>
+  <input type="password" id="apiKey" placeholder="sk-...">
+  <button id="saveKey">Save Key</button>
+  <label>License Key (Pro):</label>
+  <input type="text" id="license" placeholder="Enter license">
+  <button id="saveLicense">Activate Pro</button>
+  <p id="status"></p>
+  <script src="popup.js"></script>
+</body>
+</html>
